@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidad · Pico y Leyenda</title>
-<meta name="description" content="Qué datos trata Pico y Leyenda: ninguno de los visitantes. Cómo publicamos los vídeos con las API de TikTok, Instagram y YouTube.">
+<meta name="description" content="Qué datos trata Pico y Leyenda: ninguno de los visitantes. Sin cookies propias; YouTube solo si pulsas el vídeo. Derechos y contacto.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://picoyleyenda.github.io/privacidad.html">
 <meta property="og:site_name" content="Pico y Leyenda">
 <meta property="og:locale" content="es_ES">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Política de privacidad · Pico y Leyenda">
-<meta property="og:description" content="Qué datos trata Pico y Leyenda: ninguno de los visitantes. Cómo publicamos los vídeos con las API de TikTok, Instagram y YouTube.">
+<meta property="og:description" content="Qué datos trata Pico y Leyenda: ninguno de los visitantes. Sin cookies propias; YouTube solo si pulsas el vídeo. Derechos y contacto.">
 <meta property="og:url" content="https://picoyleyenda.github.io/privacidad.html">
 <meta property="og:image" content="https://picoyleyenda.github.io/compartir.png">
 <meta property="og:image:width" content="1200">
@@ -21,9 +21,9 @@
 <meta name="theme-color" content="#12161C">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Pixelify+Sans:wght@500;600&display=swap">
-<style>
+<link rel="preload" href="fuentes/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/pixelify-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Nunito';font-style:normal;font-weight:400 800;font-display:swap;src:url(fuentes/nunito-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Nunito';font-style:normal;font-weight:400 800;font-display:swap;src:url(fuentes/nunito-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Pixelify Sans';font-style:normal;font-weight:500 600;font-display:swap;src:url(fuentes/pixelify-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Pixelify Sans';font-style:normal;font-weight:500 600;font-display:swap;src:url(fuentes/pixelify-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{--noche:#12161C;--panel:#1B2129;--piedra:#3B3B3B;--borde:#2C333D;--tierra:#6B4A2B;--oro:#F2C14E;
 --esmeralda:#2FBF71;--rojo:#E0564B;--texto:#E8E4DA;--suave:#A3A9B2;--papel:#EDE3CF;
 --tip:#100010;--tipborde:#2D0F5E;--tiphover:#6A3FD0;--mcverde:#55FF55;--mcrojo:#FF5555;--mcoro:#FFAA00;--mcaqua:#55FFFF}
@@ -103,6 +103,13 @@ box-shadow:0 0 0 11px #000,14px 14px 0 11px rgba(0,0,0,.55);display:flex;align-i
 justify-content:center;color:var(--suave);text-align:center;margin:34px 14px 38px}
 .video.ancho16{aspect-ratio:16/9;max-width:none}
 .video iframe{width:100%;height:100%;border:0}
+.cargar-video{width:100%;height:100%;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;
+justify-content:flex-end;gap:10px;padding:18px;background:#0B1020 center/cover no-repeat;color:#fff;font:inherit}
+.cargar-video .play{font-family:'Pixelify Sans',monospace;font-size:22px;background:var(--mcoro);color:#3F2A00;
+padding:10px 18px;border:3px solid #000;box-shadow:inset -3px -3px 0 rgba(0,0,0,.3),4px 4px 0 #000}
+.cargar-video:hover .play,.cargar-video:focus-visible .play{filter:brightness(1.12)}
+.cargar-video small{background:rgba(0,0,0,.78);padding:6px 10px;font-size:13px;line-height:1.35;max-width:300px}
+.cargar-video small a{color:#fff}
 .dos{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;align-items:start}
 .caja{background:#C6C6C6;color:#3F3F3F;border:3px solid #000;padding:16px 18px;margin:16px 0;
 box-shadow:inset 4px 4px 0 #fff,inset -4px -4px 0 #555,6px 6px 0 #000}
@@ -149,22 +156,35 @@ footer .aviso b{color:var(--oro)}
   </nav>
 </div></header>
 <main><div class="ancho">
-<div class="legal"><p class="miga"><a href="index.html">Inicio</a> › Política de privacidad</p><h1>Política de privacidad</h1><p class="fecha">Última actualización: 3 de noviembre de 2026</p><h2>1. Quiénes somos</h2>
+<div class="legal"><p class="miga"><a href="index.html">Inicio</a> › Política de privacidad</p><h1>Política de privacidad</h1><p class="fecha">Última actualización: 2 de diciembre de 2026</p><h2>1. Quiénes somos y responsable</h2>
 <p>Pico y Leyenda es un canal de fans sobre secretos, mitos y leyendas del videojuego Minecraft, con presencia en YouTube,
 TikTok e Instagram, y esta web. No es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos. Minecraft es una marca de Mojang AB.</p>
+<p>Responsable del tratamiento: la persona titular del canal Pico y Leyenda.</p>
 <h2>2. Datos de quien visita esta web</h2>
 <p><b>No recogemos datos personales de los visitantes.</b> La web no tiene formularios, registro, comentarios,
-cookies propias, estadísticas ni publicidad.</p>
+cookies propias, estadísticas ni publicidad. Las tipografías se sirven desde esta misma web, sin servicios de terceros.</p>
 <ul class="juego">
-<li><b>Alojamiento.</b> La web está alojada en GitHub Pages (GitHub, Inc.). Como cualquier servidor, GitHub puede
-registrar la dirección IP y datos técnicos de la visita por seguridad. Lo explica su
-<a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>.</li>
-<li><b>Tipografías.</b> Las letras de la web se cargan desde Google Fonts, que recibe la dirección IP para enviarlas
-(<a href="https://policies.google.com/privacy">política de privacidad de Google</a>).</li>
-<li><b>Vídeos.</b> Los vídeos se muestran con el reproductor de YouTube en modo de privacidad mejorada
-(youtube-nocookie.com). Al reproducir uno se aplica la política de privacidad de Google.</li>
+<li><b>Alojamiento.</b> La web está alojada en GitHub Pages (GitHub, Inc., con sede en EE. UU.). Como cualquier
+servidor, GitHub puede registrar la dirección IP y datos técnicos de la visita para mantener el servicio seguro.
+Lo hace como responsable propio y lo explica, junto con cómo trata las transferencias internacionales, en su
+<a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>.
+Base legal: interés legítimo en que la web funcione y sea segura (art. 6.1.f del RGPD).</li>
+<li><b>Vídeos.</b> Los vídeos <b>no se cargan solos</b>: en cada ficha hay una portada propia y un botón. Solo si lo
+pulsas se carga el reproductor de YouTube (Google) en modo de privacidad mejorada (youtube-nocookie.com), que recibe
+tu dirección IP y puede guardar cookies o datos en tu navegador. Base legal: tu consentimiento, que das al pulsar.
+Se aplica la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</li>
+<li><b>Mensajes.</b> Si nos escribes por Instagram, TikTok o correo, usamos lo que nos envíes solo para responderte
+(base legal: tu solicitud) y lo borramos cuando ya no hace falta para eso. Esas redes tratan además los mensajes
+según sus propias políticas.</li>
 </ul>
-<h2>3. Cómo publicamos los vídeos</h2>
+<h2 id="cookies">3. Cookies</h2>
+<p><b>Esta web no instala cookies propias</b> ni usa estadísticas, publicidad o almacenamiento en tu navegador. Por
+eso no ves ningún aviso de cookies al entrar.</p>
+<p>La única excepción es el reproductor de YouTube: si pulsas «Ver el vídeo», YouTube (Google) puede instalar sus
+cookies o datos similares para reproducir el vídeo, recordar preferencias y medir su uso. Si no lo pulsas, no se
+carga nada de YouTube. Puedes borrarlas cuando quieras desde la configuración de tu navegador. Más información en la
+<a href="https://policies.google.com/technologies/cookies">página de cookies de Google</a>.</p>
+<h2>4. Cómo publicamos los vídeos</h2>
 <p>Para publicar los vídeos del canal usamos herramientas propias, de uso privado, que se conectan a las API
 oficiales de cada red con el permiso de la persona titular de las cuentas:</p>
 <ul class="juego">
@@ -182,19 +202,28 @@ Servicios de las API de Google</a>, incluidos los requisitos de uso limitado. Al
 aplican sus propias políticas: <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/es">TikTok</a>,
 <a href="https://privacycenter.instagram.com/policy">Instagram</a> y
 <a href="https://policies.google.com/privacy">Google/YouTube</a>.</p>
-<h2>4. Cómo retirar el acceso</h2>
+<h2>5. Cómo retirar el acceso</h2>
 <p>La persona titular puede retirar en cualquier momento el permiso concedido a estas herramientas desde la
 configuración de cada red (en Google, en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>).
 Al retirarlo se borran los permisos guardados.</p>
-<h2>5. Contacto</h2>
-<p>Para cualquier duda sobre esta política, escríbenos por mensaje privado en <a href="https://www.instagram.com/picoyleyenda/">Instagram</a> o en <a href="https://www.tiktok.com/@pico.y.leyenda">TikTok</a>.</p></div>
+<h2>6. Tus derechos</h2>
+<p>Puedes pedir el acceso, la rectificación o la supresión de tus datos, la limitación del tratamiento, la
+portabilidad y oponerte a él. Para eso, escríbenos por mensaje privado en <a href="https://www.instagram.com/picoyleyenda/">Instagram</a> o en <a href="https://www.tiktok.com/@pico.y.leyenda">TikTok</a>. Te contestamos en el plazo máximo de un mes. Si
+consideras que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos
+(<a href="https://www.aepd.es">aepd.es</a>).</p>
+<h2>7. Menores</h2>
+<p>La web no pide ni guarda datos de nadie, tampoco de menores. Si eres menor de 14 años y quieres escribirnos por
+redes, hazlo con permiso de tu madre, padre o tutor.</p>
+<h2>8. Contacto y cambios</h2>
+<p>Para cualquier duda sobre esta política, escríbenos por mensaje privado en <a href="https://www.instagram.com/picoyleyenda/">Instagram</a> o en <a href="https://www.tiktok.com/@pico.y.leyenda">TikTok</a>. Si la cambiamos, la fecha de arriba indica la última
+versión.</p></div>
 </div></main>
 <footer><div class="ancho">
   <p class="aviso"><b>Web de fans, no oficial.</b> No es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos. Minecraft es una marca de Mojang AB. Los textos, el logo y los vídeos son
   nuestros; no usamos logos ni capturas oficiales.</p>
   <p>Lo que el juego no te cuenta. · Síguenos: <a href="https://www.youtube.com/@PicoyLeyenda" rel="me noopener">YouTube @PicoyLeyenda</a> · <a href="https://www.tiktok.com/@pico.y.leyenda" rel="me noopener">TikTok @pico.y.leyenda</a> · <a href="https://www.instagram.com/picoyleyenda/" rel="me noopener">Instagram @picoyleyenda</a></p>
   <p>© 2026 Pico y Leyenda · <a href="acerca.html">Cómo comprobamos cada dato</a> ·
-  <a href="privacidad.html">Política de privacidad</a> · <a href="condiciones.html">Condiciones de uso</a></p>
+  <a href="privacidad.html">Privacidad y cookies</a> · <a href="condiciones.html">Condiciones de uso</a></p>
 </div></footer>
 </body>
 </html>
