@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo comprobamos · Pico y Leyenda</title>
+<meta name="description" content="Cómo comprobamos cada secreto y mito del juego: fuentes, veredictos y versiones.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://picoyleyenda.github.io/acerca.html">
+<meta property="og:site_name" content="Pico y Leyenda">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cómo comprobamos · Pico y Leyenda">
+<meta property="og:description" content="Cómo comprobamos cada secreto y mito del juego: fuentes, veredictos y versiones.">
+<meta property="og:url" content="https://picoyleyenda.github.io/acerca.html">
+<meta property="og:image" content="https://picoyleyenda.github.io/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pico y Leyenda: Lo que el juego no te cuenta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12161C">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Pixelify+Sans:wght@500;600&display=swap">
+<style>
+:root{--noche:#12161C;--panel:#1B2129;--piedra:#3B3B3B;--borde:#2C333D;--tierra:#6B4A2B;--oro:#F2C14E;
+--esmeralda:#2FBF71;--rojo:#E0564B;--texto:#E8E4DA;--suave:#A3A9B2;--papel:#EDE3CF}
+*{box-sizing:border-box}
+html{background:var(--noche)}
+body{margin:0;background:var(--noche);color:var(--texto);font:17px/1.65 Nunito,system-ui,sans-serif;
+background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);
+background-size:32px 32px}
+a{color:var(--oro)}
+a:hover{color:#FFD978}
+.ancho{max-width:960px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.pixel{font-family:"Pixelify Sans",Nunito,sans-serif;font-weight:600;line-height:1.2}
+h1{font-size:clamp(30px,6vw,46px);margin:.2em 0 .3em}
+h2{font-size:24px;margin:1.6em 0 .5em;color:var(--oro)}
+header{border-bottom:2px solid var(--borde);background:rgba(18,22,28,.92);position:sticky;top:0;z-index:5}
+header .ancho{display:flex;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--texto)}
+.marca img{width:38px;height:38px;image-rendering:pixelated}
+.legal h2{font-size:21px}
+h3{font-size:20px;margin:1.4em 0 .3em;color:var(--papel)}
+.faq details{background:var(--panel);border:2px solid var(--borde);padding:10px 14px;margin:8px 0}
+.faq summary{cursor:pointer;font-weight:800}
+.faq details[open] summary{color:var(--oro)}
+.faq p{margin:.6em 0 0}
+.canal p{margin:.4em 0}
+.boton{display:inline-block;background:var(--oro);color:#12161C;font-weight:800;text-decoration:none;padding:8px 14px;margin:4px 6px 4px 0;
+box-shadow:3px 3px 0 #0A0D11}
+.boton:hover{color:#12161C;background:#FFD978}
+.boton.secundario{background:transparent;color:var(--oro);border:2px solid var(--oro);padding:6px 12px}
+.legal .fecha{color:var(--suave);font-size:14px}
+.marca b{font-family:"Pixelify Sans",sans-serif;font-size:22px;font-weight:600}
+.marca b em{font-style:normal;color:var(--oro)}
+.fan{font-size:12px;color:var(--suave);border:1px solid var(--borde);padding:2px 8px}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--texto);text-decoration:none;font-weight:700;font-size:15px}
+nav a:hover{color:var(--oro)}
+.borrador-aviso{background:var(--rojo);color:#fff;text-align:center;font-weight:800;padding:6px 16px;font-size:14px;letter-spacing:.04em}
+main{padding:28px 0 48px}
+.heroe{padding:40px 0 20px}
+.heroe .lema{font-family:"Pixelify Sans",sans-serif;color:var(--oro);font-size:18px;letter-spacing:.06em;text-transform:uppercase}
+.heroe p{max-width:640px;color:var(--suave);font-size:19px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.tarjeta{display:block;background:var(--panel);border:2px solid var(--borde);padding:18px;text-decoration:none;color:var(--texto);
+box-shadow:4px 4px 0 #0A0D11;transition:transform .12s,border-color .12s}
+.tarjeta:hover{transform:translate(-2px,-2px);border-color:var(--oro);color:var(--texto)}
+.tarjeta h3{margin:.4em 0;font-size:20px}
+.tarjeta p{margin:0;color:var(--suave);font-size:15px}
+.num{font-family:"Pixelify Sans",sans-serif;color:var(--suave);font-size:14px}
+.sello{display:inline-block;font-family:"Pixelify Sans",sans-serif;font-size:14px;padding:3px 10px;border:2px solid;font-weight:600}
+.sello.cierto{color:var(--esmeralda)}.sello.falso{color:var(--rojo)}.sello.medias{color:var(--oro)}
+.sello.borrador{color:#fff;background:var(--rojo);border-color:var(--rojo)}
+.miga{font-size:14px;color:var(--suave)}
+.miga a{color:var(--suave)}
+.cabecera-ficha{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.resumen{font-size:20px;color:var(--papel);max-width:720px}
+.video{aspect-ratio:9/16;max-width:340px;background:var(--panel);border:2px solid var(--borde);display:flex;align-items:center;
+justify-content:center;color:var(--suave);text-align:center;padding:16px;margin:20px 0}
+.video.ancho16{aspect-ratio:16/9;max-width:none}
+.video iframe{width:100%;height:100%;border:0}
+.dos{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+.caja{background:var(--panel);border:2px solid var(--borde);padding:16px 18px;margin:16px 0}
+.caja h2{margin-top:0;font-size:20px}
+.caja dl{margin:0}.caja dt{color:var(--suave);font-size:14px}.caja dd{margin:0 0 10px}
+.juego li{margin:.4em 0}
+.juego li::marker{content:"▪ ";color:var(--esmeralda)}
+.fuentes li{margin:.3em 0;word-break:break-word}
+.etiquetas{display:flex;gap:8px;flex-wrap:wrap;padding:0;list-style:none}
+.etiquetas li{border:1px solid var(--borde);padding:2px 10px;font-size:14px;color:var(--suave)}
+.navserie{display:flex;justify-content:space-between;gap:12px;margin-top:32px;flex-wrap:wrap}
+footer{border-top:2px solid var(--borde);padding:28px 0 40px;color:var(--suave);font-size:14px}
+footer .aviso{border:2px dashed var(--borde);padding:12px 14px;margin-bottom:14px;color:var(--texto)}
+footer .aviso b{color:var(--oro)}
+@media (max-width:760px){.dos{grid-template-columns:1fr}nav{margin-left:0;width:100%;padding-bottom:8px}.fan{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://picoyleyenda.github.io/#marca", "name": "Pico y Leyenda", "url": "https://picoyleyenda.github.io/", "logo": "https://picoyleyenda.github.io/logo.png", "image": "https://picoyleyenda.github.io/compartir.png", "slogan": "Lo que el juego no te cuenta.", "sameAs": ["https://www.youtube.com/@PicoyLeyenda", "https://www.tiktok.com/@pico.y.leyenda", "https://www.instagram.com/picoyleyenda/"]}, {"@type": "AboutPage", "name": "Cómo comprobamos cada leyenda", "url": "https://picoyleyenda.github.io/acerca.html"}]}</script>
+</head>
+<body>
+<header><div class="ancho">
+  <a class="marca" href="index.html"><img src="apple-touch-icon.png" width="38" height="38" alt=""><b>Pico <em>y</em> Leyenda</b></a>
+  <span class="fan">Web de fans · no oficial</span>
+  <nav aria-label="Principal">
+    <a href="index.html#leyendas">Leyendas</a>
+    <a href="index.html#series">Series</a>
+    <a href="acerca.html">Cómo comprobamos</a>
+  </nav>
+</div></header>
+<main><div class="ancho">
+<h1>Cómo comprobamos cada leyenda</h1>
+<p class="resumen">Pico y Leyenda cuenta leyendas del juego de bloques: unas son ciertas y otras no.
+Lo que decide el veredicto son las fuentes, no la fama del mito.</p>
+<h2>Las fuentes</h2>
+<ul class="juego"><li>La Minecraft Wiki y las notas de versión oficiales.</li>
+<li>Lo que dicen los propios desarrolladores, con enlace a la entrevista o la publicación.</li>
+<li>Prueba en el juego cuando se puede, diciendo en qué edición y versión.</li></ul>
+<h2>Los veredictos</h2>
+<p><span class="sello cierto">Leyenda cierta</span> las fuentes lo confirman.
+<span class="sello falso">Leyenda falsa</span> las fuentes lo desmienten.
+<span class="sello medias">Cierta a medias</span> hay parte de verdad, pero se cuenta mal o depende de la versión.</p>
+<h2>Versiones</h2>
+<p>Java Edition y Bedrock Edition no siempre funcionan igual. Si un dato depende de la edición o de la versión, la
+ficha lo dice en el recuadro «Versión».</p>
+<h2>Web de fans</h2>
+<p>No es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos. Minecraft es una marca de Mojang AB. Esta web no usa el logo, la tipografía ni capturas oficiales del juego. Los textos y el
+logo de Pico y Leyenda son propios.</p>
+<p>¿Has visto un error? Escríbenos en los comentarios del vídeo y corregimos la ficha.</p>
+</div></main>
+<footer><div class="ancho">
+  <p class="aviso"><b>Web de fans, no oficial.</b> No es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos. Minecraft es una marca de Mojang AB. Los textos, el logo y los vídeos son
+  nuestros; no usamos logos ni capturas oficiales.</p>
+  <p>Lo que el juego no te cuenta. · Síguenos: <a href="https://www.youtube.com/@PicoyLeyenda" rel="me noopener">YouTube @PicoyLeyenda</a> · <a href="https://www.tiktok.com/@pico.y.leyenda" rel="me noopener">TikTok @pico.y.leyenda</a> · <a href="https://www.instagram.com/picoyleyenda/" rel="me noopener">Instagram @picoyleyenda</a></p>
+  <p>© 2026 Pico y Leyenda · <a href="acerca.html">Cómo comprobamos cada dato</a> ·
+  <a href="privacidad.html">Política de privacidad</a> · <a href="condiciones.html">Condiciones de uso</a></p>
+</div></footer>
+</body>
+</html>

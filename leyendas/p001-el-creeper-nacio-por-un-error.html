@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Origen del Creeper: el modelo de cerdo fallido que se convirtió en monstruo · Pico y Leyenda</title>
+<meta name="description" content="Sí: el Creeper salió de un modelo de cerdo mal hecho. Al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y Notch decidió guardarlo para una…">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html">
+<meta property="og:site_name" content="Pico y Leyenda">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Origen del Creeper: el modelo de cerdo fallido que se convirtió en monstruo · Pico y Leyenda">
+<meta property="og:description" content="Sí: el Creeper salió de un modelo de cerdo mal hecho. Al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y Notch decidió guardarlo para una…">
+<meta property="og:url" content="https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html">
+<meta property="og:image" content="https://picoyleyenda.github.io/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pico y Leyenda: Lo que el juego no te cuenta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12161C">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Pixelify+Sans:wght@500;600&display=swap">
+<style>
+:root{--noche:#12161C;--panel:#1B2129;--piedra:#3B3B3B;--borde:#2C333D;--tierra:#6B4A2B;--oro:#F2C14E;
+--esmeralda:#2FBF71;--rojo:#E0564B;--texto:#E8E4DA;--suave:#A3A9B2;--papel:#EDE3CF}
+*{box-sizing:border-box}
+html{background:var(--noche)}
+body{margin:0;background:var(--noche);color:var(--texto);font:17px/1.65 Nunito,system-ui,sans-serif;
+background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);
+background-size:32px 32px}
+a{color:var(--oro)}
+a:hover{color:#FFD978}
+.ancho{max-width:960px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.pixel{font-family:"Pixelify Sans",Nunito,sans-serif;font-weight:600;line-height:1.2}
+h1{font-size:clamp(30px,6vw,46px);margin:.2em 0 .3em}
+h2{font-size:24px;margin:1.6em 0 .5em;color:var(--oro)}
+header{border-bottom:2px solid var(--borde);background:rgba(18,22,28,.92);position:sticky;top:0;z-index:5}
+header .ancho{display:flex;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--texto)}
+.marca img{width:38px;height:38px;image-rendering:pixelated}
+.legal h2{font-size:21px}
+h3{font-size:20px;margin:1.4em 0 .3em;color:var(--papel)}
+.faq details{background:var(--panel);border:2px solid var(--borde);padding:10px 14px;margin:8px 0}
+.faq summary{cursor:pointer;font-weight:800}
+.faq details[open] summary{color:var(--oro)}
+.faq p{margin:.6em 0 0}
+.canal p{margin:.4em 0}
+.boton{display:inline-block;background:var(--oro);color:#12161C;font-weight:800;text-decoration:none;padding:8px 14px;margin:4px 6px 4px 0;
+box-shadow:3px 3px 0 #0A0D11}
+.boton:hover{color:#12161C;background:#FFD978}
+.boton.secundario{background:transparent;color:var(--oro);border:2px solid var(--oro);padding:6px 12px}
+.legal .fecha{color:var(--suave);font-size:14px}
+.marca b{font-family:"Pixelify Sans",sans-serif;font-size:22px;font-weight:600}
+.marca b em{font-style:normal;color:var(--oro)}
+.fan{font-size:12px;color:var(--suave);border:1px solid var(--borde);padding:2px 8px}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+nav a{color:var(--texto);text-decoration:none;font-weight:700;font-size:15px}
+nav a:hover{color:var(--oro)}
+.borrador-aviso{background:var(--rojo);color:#fff;text-align:center;font-weight:800;padding:6px 16px;font-size:14px;letter-spacing:.04em}
+main{padding:28px 0 48px}
+.heroe{padding:40px 0 20px}
+.heroe .lema{font-family:"Pixelify Sans",sans-serif;color:var(--oro);font-size:18px;letter-spacing:.06em;text-transform:uppercase}
+.heroe p{max-width:640px;color:var(--suave);font-size:19px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.tarjeta{display:block;background:var(--panel);border:2px solid var(--borde);padding:18px;text-decoration:none;color:var(--texto);
+box-shadow:4px 4px 0 #0A0D11;transition:transform .12s,border-color .12s}
+.tarjeta:hover{transform:translate(-2px,-2px);border-color:var(--oro);color:var(--texto)}
+.tarjeta h3{margin:.4em 0;font-size:20px}
+.tarjeta p{margin:0;color:var(--suave);font-size:15px}
+.num{font-family:"Pixelify Sans",sans-serif;color:var(--suave);font-size:14px}
+.sello{display:inline-block;font-family:"Pixelify Sans",sans-serif;font-size:14px;padding:3px 10px;border:2px solid;font-weight:600}
+.sello.cierto{color:var(--esmeralda)}.sello.falso{color:var(--rojo)}.sello.medias{color:var(--oro)}
+.sello.borrador{color:#fff;background:var(--rojo);border-color:var(--rojo)}
+.miga{font-size:14px;color:var(--suave)}
+.miga a{color:var(--suave)}
+.cabecera-ficha{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.resumen{font-size:20px;color:var(--papel);max-width:720px}
+.video{aspect-ratio:9/16;max-width:340px;background:var(--panel);border:2px solid var(--borde);display:flex;align-items:center;
+justify-content:center;color:var(--suave);text-align:center;padding:16px;margin:20px 0}
+.video.ancho16{aspect-ratio:16/9;max-width:none}
+.video iframe{width:100%;height:100%;border:0}
+.dos{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start}
+.caja{background:var(--panel);border:2px solid var(--borde);padding:16px 18px;margin:16px 0}
+.caja h2{margin-top:0;font-size:20px}
+.caja dl{margin:0}.caja dt{color:var(--suave);font-size:14px}.caja dd{margin:0 0 10px}
+.juego li{margin:.4em 0}
+.juego li::marker{content:"▪ ";color:var(--esmeralda)}
+.fuentes li{margin:.3em 0;word-break:break-word}
+.etiquetas{display:flex;gap:8px;flex-wrap:wrap;padding:0;list-style:none}
+.etiquetas li{border:1px solid var(--borde);padding:2px 10px;font-size:14px;color:var(--suave)}
+.navserie{display:flex;justify-content:space-between;gap:12px;margin-top:32px;flex-wrap:wrap}
+footer{border-top:2px solid var(--borde);padding:28px 0 40px;color:var(--suave);font-size:14px}
+footer .aviso{border:2px dashed var(--borde);padding:12px 14px;margin-bottom:14px;color:var(--texto)}
+footer .aviso b{color:var(--oro)}
+@media (max-width:760px){.dos{grid-template-columns:1fr}nav{margin-left:0;width:100%;padding-bottom:8px}.fan{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://picoyleyenda.github.io/#marca", "name": "Pico y Leyenda", "url": "https://picoyleyenda.github.io/", "logo": "https://picoyleyenda.github.io/logo.png", "image": "https://picoyleyenda.github.io/compartir.png", "slogan": "Lo que el juego no te cuenta.", "sameAs": ["https://www.youtube.com/@PicoyLeyenda", "https://www.tiktok.com/@pico.y.leyenda", "https://www.instagram.com/picoyleyenda/"]}, {"@type": "Article", "@id": "https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html#ficha", "headline": "Origen del Creeper: el modelo de cerdo fallido que se convirtió en monstruo", "description": "Sí: el Creeper salió de un modelo de cerdo mal hecho. Al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y Notch decidió guardarlo para una criatura que diera miedo.", "inLanguage": "es", "url": "https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html", "mainEntityOfPage": "https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html", "author": {"@id": "https://picoyleyenda.github.io/#marca"}, "publisher": {"@id": "https://picoyleyenda.github.io/#marca"}, "keywords": "creeper, origen del creeper, mobs, historia del juego, Notch", "citation": ["https://www.minecraft.net/en-us/article/meet-creeper", "https://minecraft.wiki/w/Creeper", "https://minecraft.wiki/w/Java_Edition_Classic_0.24_SURVIVAL_TEST", "https://archive.org/download/Minecraft_IRC_Logs_2009/DBN-IRC-Logs/%23minecraft.20090820.log"], "datePublished": "2026-11-05T19:00:00+01:00", "isPartOf": {"@type": "CreativeWorkSeries", "name": "El origen de…", "url": "https://picoyleyenda.github.io/series/el-origen-de.html"}, "video": {"@type": "VideoObject", "name": "¿El Creeper nació por un error?", "description": "Sí: el Creeper salió de un modelo de cerdo mal hecho. Al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y Notch decidió guardarlo para una criatura que diera miedo.", "uploadDate": "2026-11-05T19:00:00+01:00", "thumbnailUrl": "https://i.ytimg.com/vi/K8e8WS2UcOw/hqdefault.jpg", "embedUrl": "https://www.youtube.com/embed/K8e8WS2UcOw", "contentUrl": "https://www.youtube.com/watch?v=K8e8WS2UcOw", "publisher": {"@id": "https://picoyleyenda.github.io/#marca"}}, "articleBody": "El Creeper es el monstruo más famoso del juego de bloques, y no lo diseñó nadie a propósito. Empezó como un cerdo que salió mal en agosto de 2009, cuando el juego todavía estaba en sus primeras semanas de desarrollo.\n\nMarkus «Notch» Persson, el creador del juego, estaba haciendo el modelo del cerdo. Según contó años después Jens «Jeb» Bergensten en la web oficial, Notch confundió el alto con el ancho (o el giro del modelo), y el cerdo quedó de pie en lugar de tumbado.\n\nEl resultado fue una figura alta y estrecha, con las cuatro patas cortas juntas abajo. Un cerdo que no parecía un cerdo.\n\nEl 20 de agosto de 2009 Notch enseñó ese modelo fallido en el chat del juego. Al verlo moverse comentó que daba más miedo animado y que lo guardaría para una criatura que diera miedo. Esa frase, recogida en los registros de aquel chat, es casi el acta de nacimiento del Creeper.\n\nEl Creeper entró en el juego muy poco después: en Java Edition Classic 0.24_SURVIVAL_TEST, del 1 de septiembre de 2009. Aquel primer Creeper no se acercaba sin ruido para explotar a tu lado: atacaba cuerpo a cuerpo y solo explotaba al morir.\n\nSu forma de atacar cambió más adelante, durante el desarrollo de 2010, hasta convertirse en el enemigo silencioso que conocemos. En la edición de bolsillo, la actual Bedrock, llegó con Pocket Edition Alpha v0.3.3.\n\nEl cuerpo del Creeper conserva lo que quedó de aquel error: un tronco alto y cuatro patas cortas debajo, la misma estructura que el cerdo fallido. Por eso, cuando lo ves acercarse, en el fondo estás viendo un cerdo de pie."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://picoyleyenda.github.io/"}, {"@type": "ListItem", "position": 2, "name": "El origen de…", "item": "https://picoyleyenda.github.io/series/el-origen-de.html"}, {"@type": "ListItem", "position": 3, "name": "¿El Creeper nació por un error?", "item": "https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html"}]}, {"@type": "FAQPage", "@id": "https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html#faq", "mainEntity": [{"@type": "Question", "name": "¿El Creeper era un cerdo?", "acceptedAnswer": {"@type": "Answer", "text": "Casi. Salió de un modelo de cerdo fallido: al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y ese cuerpo se aprovechó para el Creeper."}}, {"@type": "Question", "name": "¿Quién diseñó el Creeper?", "acceptedAnswer": {"@type": "Answer", "text": "Nadie lo diseñó a propósito. Lo creó Notch por error mientras hacía el cerdo, y decidió guardarlo para una criatura que diera miedo."}}, {"@type": "Question", "name": "¿Cuándo apareció el Creeper en el juego?", "acceptedAnswer": {"@type": "Answer", "text": "En Java Edition Classic 0.24_SURVIVAL_TEST, el 1 de septiembre de 2009. En la edición de bolsillo (hoy Bedrock), en Pocket Edition Alpha v0.3.3."}}, {"@type": "Question", "name": "¿El primer Creeper explotaba al acercarse?", "acceptedAnswer": {"@type": "Answer", "text": "No. En aquella primera versión atacaba cuerpo a cuerpo y solo explotaba al morir. Lo de acercarse y explotar junto al jugador llegó después."}}, {"@type": "Question", "name": "¿Por qué el Creeper tiene cuatro patas?", "acceptedAnswer": {"@type": "Answer", "text": "Porque su cuerpo es el de un cerdo puesto de pie: un tronco alto con cuatro patas cortas debajo."}}]}]}</script>
+</head>
+<body>
+<header><div class="ancho">
+  <a class="marca" href="../index.html"><img src="../apple-touch-icon.png" width="38" height="38" alt=""><b>Pico <em>y</em> Leyenda</b></a>
+  <span class="fan">Web de fans · no oficial</span>
+  <nav aria-label="Principal">
+    <a href="../index.html#leyendas">Leyendas</a>
+    <a href="../index.html#series">Series</a>
+    <a href="../acerca.html">Cómo comprobamos</a>
+  </nav>
+</div></header>
+<main><div class="ancho">
+<p class="miga"><a href="../index.html">Inicio</a> › <a href="../series/el-origen-de.html">El origen de…</a> › P001</p>
+<article>
+<div class="cabecera-ficha"><span class="sello cierto">Leyenda cierta</span></div>
+<h1>¿El Creeper nació por un error?</h1>
+<p class="resumen">Sí: el Creeper salió de un modelo de cerdo mal hecho. Al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y Notch decidió guardarlo para una criatura que diera miedo.</p>
+<div class="dos">
+<div>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/K8e8WS2UcOw" title="¿El Creeper nació por un error?" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture"></iframe></div>
+<h2>La leyenda</h2>
+<p>El Creeper es el monstruo más famoso del juego de bloques, y no lo diseñó nadie a propósito. Empezó como un cerdo que salió mal en agosto de 2009, cuando el juego todavía estaba en sus primeras semanas de desarrollo.</p><h3>Un cerdo con las medidas cambiadas</h3><p>Markus «Notch» Persson, el creador del juego, estaba haciendo el modelo del cerdo. Según contó años después Jens «Jeb» Bergensten en la web oficial, Notch confundió el alto con el ancho (o el giro del modelo), y el cerdo quedó de pie en lugar de tumbado.</p><p>El resultado fue una figura alta y estrecha, con las cuatro patas cortas juntas abajo. Un cerdo que no parecía un cerdo.</p><h3>«Da más miedo animado»</h3><p>El 20 de agosto de 2009 Notch enseñó ese modelo fallido en el chat del juego. Al verlo moverse comentó que daba más miedo animado y que lo guardaría para una criatura que diera miedo. Esa frase, recogida en los registros de aquel chat, es casi el acta de nacimiento del Creeper.</p><h3>Del modelo fallido al primer Creeper</h3><p>El Creeper entró en el juego muy poco después: en Java Edition Classic 0.24_SURVIVAL_TEST, del 1 de septiembre de 2009. Aquel primer Creeper no se acercaba sin ruido para explotar a tu lado: atacaba cuerpo a cuerpo y solo explotaba al morir.</p><p>Su forma de atacar cambió más adelante, durante el desarrollo de 2010, hasta convertirse en el enemigo silencioso que conocemos. En la edición de bolsillo, la actual Bedrock, llegó con Pocket Edition Alpha v0.3.3.</p><h3>Por qué sigue teniendo patas de cerdo</h3><p>El cuerpo del Creeper conserva lo que quedó de aquel error: un tronco alto y cuatro patas cortas debajo, la misma estructura que el cerdo fallido. Por eso, cuando lo ves acercarse, en el fondo estás viendo un cerdo de pie.</p>
+<h2>Qué dice el juego</h2>
+<ul class="juego"><li>El Creeper es un monstruo hostil que aparece en zonas oscuras de la superficie y de las cuevas.</li><li>No hace ruido al caminar: solo se oye un siseo justo antes de explotar, aproximadamente un segundo y medio después de encenderse.</li><li>Si le cae un rayo se convierte en Creeper cargado, con una explosión mucho más fuerte.</li><li>Huye de los gatos y los ocelotes.</li><li>Al morir suelta pólvora; si lo mata la flecha de un esqueleto, suelta además un disco de música.</li></ul>
+<h2>Preguntas frecuentes</h2><div class="faq"><details><summary>¿El Creeper era un cerdo?</summary><p>Casi. Salió de un modelo de cerdo fallido: al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y ese cuerpo se aprovechó para el Creeper.</p></details><details><summary>¿Quién diseñó el Creeper?</summary><p>Nadie lo diseñó a propósito. Lo creó Notch por error mientras hacía el cerdo, y decidió guardarlo para una criatura que diera miedo.</p></details><details><summary>¿Cuándo apareció el Creeper en el juego?</summary><p>En Java Edition Classic 0.24_SURVIVAL_TEST, el 1 de septiembre de 2009. En la edición de bolsillo (hoy Bedrock), en Pocket Edition Alpha v0.3.3.</p></details><details><summary>¿El primer Creeper explotaba al acercarse?</summary><p>No. En aquella primera versión atacaba cuerpo a cuerpo y solo explotaba al morir. Lo de acercarse y explotar junto al jugador llegó después.</p></details><details><summary>¿Por qué el Creeper tiene cuatro patas?</summary><p>Porque su cuerpo es el de un cerdo puesto de pie: un tronco alto con cuatro patas cortas debajo.</p></details></div>
+<h2>Fuentes</h2>
+<ol class="fuentes"><li><a href="https://www.minecraft.net/en-us/article/meet-creeper" rel="noopener">Meet the Creeper · minecraft.net (web oficial, 2017)</a></li><li><a href="https://minecraft.wiki/w/Creeper" rel="noopener">Creeper · Minecraft Wiki (Historia y Desarrollo)</a></li><li><a href="https://minecraft.wiki/w/Java_Edition_Classic_0.24_SURVIVAL_TEST" rel="noopener">Java Edition Classic 0.24_SURVIVAL_TEST · Minecraft Wiki</a></li><li><a href="https://archive.org/download/Minecraft_IRC_Logs_2009/DBN-IRC-Logs/%23minecraft.20090820.log" rel="noopener">Registro del chat #minecraft del 20/8/2009 · Internet Archive</a></li></ol>
+<div class="caja canal"><h2>Míralo en YouTube</h2><p>Esta leyenda tiene su vídeo en el canal <b>Pico y Leyenda</b>. Allí hay más secretos y mitos del juego, todos con sus fuentes.</p><p><a class="boton" href="https://www.youtube.com/watch?v=K8e8WS2UcOw" rel="noopener">Ver el vídeo</a> <a class="boton secundario" href="https://www.youtube.com/@PicoyLeyenda?sub_confirmation=1" rel="noopener">Suscribirse a @PicoyLeyenda</a></p></div>
+<ul class="etiquetas"><li>#creeper</li><li>#origen del creeper</li><li>#mobs</li><li>#historia del juego</li><li>#Notch</li></ul>
+</div>
+<aside>
+<div class="caja"><h2>Versión</h2><dl><dt>Edición</dt><dd>Java y Bedrock</dd><dt>Desde</dt><dd>Java Edition Classic 0.24_SURVIVAL_TEST (1/9/2009) · Bedrock: Pocket Edition Alpha v0.3.3</dd><dt>Nota</dt><dd>En esa primera versión de Java el Creeper atacaba cuerpo a cuerpo y explotaba solo al morir. Lo que dice el juego hoy vale para Java y Bedrock.</dd></dl></div>
+<div class="caja"><h2>Ficha</h2><dl><dt>Ficha</dt><dd>P001</dd><dt>Serie</dt><dd><a href="../series/el-origen-de.html">El origen de…</a> · nº 1</dd><dt>Publicado</dt><dd>5 de noviembre de 2026</dd><dt>Vídeo</dt><dd><a href="https://www.youtube.com/watch?v=K8e8WS2UcOw">Ver en YouTube</a></dd></dl></div>
+</aside>
+</div>
+<div class="navserie"><span></span><span></span></div>
+</article>
+</div></main>
+<footer><div class="ancho">
+  <p class="aviso"><b>Web de fans, no oficial.</b> No es un producto oficial de Minecraft. No está aprobado por Mojang ni Microsoft ni asociado con ellos. Minecraft es una marca de Mojang AB. Los textos, el logo y los vídeos son
+  nuestros; no usamos logos ni capturas oficiales.</p>
+  <p>Lo que el juego no te cuenta. · Síguenos: <a href="https://www.youtube.com/@PicoyLeyenda" rel="me noopener">YouTube @PicoyLeyenda</a> · <a href="https://www.tiktok.com/@pico.y.leyenda" rel="me noopener">TikTok @pico.y.leyenda</a> · <a href="https://www.instagram.com/picoyleyenda/" rel="me noopener">Instagram @picoyleyenda</a></p>
+  <p>© 2026 Pico y Leyenda · <a href="../acerca.html">Cómo comprobamos cada dato</a> ·
+  <a href="../privacidad.html">Política de privacidad</a> · <a href="../condiciones.html">Condiciones de uso</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+# Pico y Leyenda
+
+> Lo que el juego no te cuenta. Secretos, mitos y leyendas del mundo cúbico, explicados con datos de verdad. Unas son ciertas y otras no.
+
+Pico y Leyenda es una web de fans en español, no oficial, sobre secretos, mitos y leyendas del videojuego Minecraft. Cada ficha cuenta una leyenda, dice si es cierta o falsa, qué hace el juego de verdad, en qué edición y versión, y enlaza sus fuentes (Minecraft Wiki, notas de versión).
+
+- [Cómo comprobamos cada leyenda](https://picoyleyenda.github.io/acerca.html)
+
+## Series
+
+- [Leyenda o verdad](https://picoyleyenda.github.io/series/leyenda-o-verdad.html): Los mitos más contados del juego, uno a uno: Herobrine, semillas malditas, versiones perdidas. Cada uno acaba con un veredicto y sus fuentes.
+- [El origen de…](https://picoyleyenda.github.io/series/el-origen-de.html): Cómo nació cada criatura, bloque y dimensión del mundo cúbico: errores, ideas descartadas y decisiones que cambiaron el juego.
+- [¿Qué pasaría si…?](https://picoyleyenda.github.io/series/que-pasaria-si.html): Las mecánicas del juego llevadas al límite, y cuentas atrás de los cinco secretos de cada bioma o dimensión, comprobadas en el juego y en la wiki.
+
+## Leyendas
+
+- [Origen del Creeper: el modelo de cerdo fallido que se convirtió en monstruo](https://picoyleyenda.github.io/leyendas/p001-el-creeper-nacio-por-un-error.html) (Leyenda cierta; Java y Bedrock): Sí: el Creeper salió de un modelo de cerdo mal hecho. Al crearlo se cambiaron el alto y el ancho, el cerdo quedó de pie y Notch decidió guardarlo para una criatura que diera miedo.
+
+## Más
+
+- [Canal de YouTube](https://www.youtube.com/@PicoyLeyenda)
+- [TikTok](https://www.tiktok.com/@pico.y.leyenda)
+- [Instagram](https://www.instagram.com/picoyleyenda/)
+- [Política de privacidad](https://picoyleyenda.github.io/privacidad.html)
+- [Condiciones de uso](https://picoyleyenda.github.io/condiciones.html)
