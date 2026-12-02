@@ -34,4 +34,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://picoyleyenda.github.io/sitemap.xml
+Sitemap: https://pico.eokgamestudio.com/sitemap.xml
