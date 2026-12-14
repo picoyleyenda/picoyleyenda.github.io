@@ -12,6 +12,11 @@ Pico y Leyenda es una web de fans en español, no oficial, sobre secretos, mitos
 - [El origen de…](https://pico.eokgamestudio.com/series/el-origen-de.html): Cómo nació cada criatura, bloque y dimensión del mundo cúbico: errores, ideas descartadas y decisiones que cambiaron el juego.
 - [¿Qué pasaría si…?](https://pico.eokgamestudio.com/series/que-pasaria-si.html): Las mecánicas del juego llevadas al límite, y cuentas atrás de los cinco secretos de cada bioma o dimensión, comprobadas en el juego y en la wiki.
 
+## Secciones
+
+- [Secretos de mobs](https://pico.eokgamestudio.com/secciones/secretos-de-mobs.html): Lo que no se ve de los mobs del juego: de dónde salieron, qué hacen cuando nadie mira y qué dice el código de verdad. Cada dato, con su fuente debajo del vídeo.
+- [Trucos para sobrevivir](https://pico.eokgamestudio.com/secciones/trucos-para-sobrevivir.html): Trucos comprobados para no morir en tu mundo: qué funciona de verdad, en qué edición y desde qué versión. Cada dato, con su fuente debajo del vídeo.
+
 ## Leyendas
 
 - [Slimes en Bedrock: dónde salen y por qué son los mismos para todos](https://pico.eokgamestudio.com/leyendas/p047-donde-salen-los-slimes-en-bedrock.html) (Leyenda cierta; Java y Bedrock): Uno de cada diez chunks es un chunk de slimes. En Java dependen de la semilla del mundo; en Bedrock están en las mismas coordenadas en todos los mundos. En esos chunks, los slimes salen por debajo de Y=40.
